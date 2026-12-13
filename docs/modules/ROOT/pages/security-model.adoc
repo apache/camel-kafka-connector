@@ -77,9 +77,9 @@ through a worker properties file. Its trust model reflects that.
   configuration through the Kafka Connect REST API or worker config)
 | Fully trusted
 | Set `camel.source.url` / `camel.sink.url` to *any* Camel endpoint URI;
-  reference arbitrary beans with `camel.beans.aggregate=#class:fqcn`; pass
-  `#class:` object properties through `camel.component.*` /
-  `camel.sink.endpoint.*` / `camel.source.endpoint.*`; choose any data format
+  reference arbitrary beans with `+camel.beans.aggregate=#class:fqcn+`; pass
+  `+#class:+` object properties through `+camel.component.*+` /
+  `+camel.sink.endpoint.*+` / `+camel.source.endpoint.*+`; choose any data format
   for `marshal` / `unmarshal`; choose the error handler and idempotent
   repository; and configure any Single Message Transform, including ones that
   load a class named in the config. A connector configuration is route code.
